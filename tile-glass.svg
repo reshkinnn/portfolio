@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+ <defs>
+  <linearGradient id="glass" x2=".28" y2="1" gradientUnits="objectBoundingBox">
+   <stop stop-color="#fff" stop-opacity=".36"/>
+   <stop offset=".19" stop-color="#fff" stop-opacity=".12"/>
+   <stop offset=".65" stop-color="#fff" stop-opacity="0"/>
+   <stop offset="1" stop-color="#494b43" stop-opacity=".10"/>
+  </linearGradient>
+  <filter id="frost" x="0%" y="0%" width="100%" height="100%">
+   <feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="2" seed="12"/>
+   <feColorMatrix type="saturate" values="0"/>
+  </filter>
+ </defs>
+ <path fill="url(#glass)" d="M0 0h64v64H0z"/>
+ <path filter="url(#frost)" opacity=".09" d="M0 0h64v64H0z"/>
+ <path fill="none" stroke="#262821" stroke-opacity=".15" stroke-width="1.7" d="M.85.85h62.3v62.3H.85z"/>
+ <path fill="none" stroke="#fff" stroke-opacity=".60" stroke-width="1.7" d="M2 62V2h60"/>
+</svg>
