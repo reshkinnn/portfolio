@@ -3,10 +3,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Комплект Ресурс · Андрей Ли</title>
 <meta name="description" content="От выбора направления работ до карточки объекта и заявки.">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css?v=icon-pause">
 <link rel="stylesheet" href="case.css?v=1">
 <script src="contact.js?v=icon-pause" defer></script>
 <script src="case-viewer.js?v=1" defer></script>
+<script src="page-scroll.js" defer></script>
 </head><body class="case-page" id="top">
 <a class="case-skip" href="#case">К кейсу</a>
 <header class="case-head"><div class="case-inner case-head-row">
@@ -65,7 +69,7 @@
   </div>
  </div>
 </footer>
-<dialog class="case-dialog" aria-label="Увеличенный скриншот">
+<dialog class="case-dialog" data-native-scroll aria-label="Увеличенный скриншот">
  <form method="dialog"><button class="case-close" aria-label="Закрыть скриншот">×</button></form>
  <div class="case-dialog-scroll"><img alt=""></div>
 </dialog>
